@@ -44,16 +44,28 @@ To execute unit tests with the [Karma](https://karma-runner.github.io) test runn
 ng test
 ```
 
-## Running end-to-end tests
+## Temperature Display
 
-For end-to-end (e2e) testing, run:
+As a South African I only know one way of telling the temperature:
 
-```bash
-ng e2e
+```
+🔆 Degrees Celsius 🔆
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Design Decisions
 
-## Additional Resources
+```
+- Mobile first design (responsive) using Bootstrap 5.
+- Used Angular 19 because it has an established built in state management facility called Angular Signals
+  and this was an opportunity for me to use it. Angular 19 also supports standalone components which makes
+  it the perfect version to compete with React as a modern day framework. 
+- Spent a LOT of time on design to provide a true modern experience of what a commercial weather app looks
+  like, using the API results to change the background colors and gradients based on the returned results
+  including appropriate icons per weather state (dynamic backgrounds).
+- Multi Component design: Even though this could've been done in one component (AppComponent) I decided to
+  demonstrate best practices of seperation of concerns by seperating key functions into different components.
+- Animations: While there were no requirement for animations, I decided to add a few on the suggested cities
+  and the weather display tile when a result is returned.
+```
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
