@@ -68,4 +68,6 @@ As a South African I only know one way of telling the temperature:
   and the weather display tile when a result is returned.
 ```
 
+## Deployed Instance of this assessment ˖⁺‧₊˚✦
 
+https://lekker-forecast.web.app/
