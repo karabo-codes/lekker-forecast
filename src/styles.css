@@ -1,1 +1,125 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+:root {
+  --sunny-primary: #FFD700;
+  --sunny-secondary: #FFA500;
+  --sunny-bg: linear-gradient(135deg, #87CEEB 0%, #98D8E8 100%);
+
+  --rainy-primary: #4682B4;
+  --rainy-secondary: #2F4F4F;
+  --rainy-bg: linear-gradient(135deg, #2C3E50 0%, #4CA1AF 100%);
+
+  --cloudy-primary: #708090;
+  --cloudy-secondary: #A9A9A9;
+  --cloudy-bg: linear-gradient(135deg, #BDC3C7 0%, #2C3E50 100%);
+
+  --stormy-primary: #483D8B;
+  --stormy-secondary: #191970;
+  --stormy-bg: linear-gradient(135deg, #232526 0%, #414345 100%);
+
+  --clear-primary: #00BFFF;
+  --clear-secondary: #1E90FF;
+  --clear-bg: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+.weather-sunny {
+  background: var(--sunny-bg);
+  color: #2c3e50;
+}
+
+.weather-rainy {
+  background: var(--rainy-bg);
+  color: #ffffff;
+}
+
+.weather-cloudy {
+  background: var(--cloudy-bg);
+  color: #ffffff;
+}
+
+.weather-stormy {
+  background: var(--stormy-bg);
+  color: #ffffff;
+}
+
+.weather-clear {
+  background: var(--clear-bg);
+  color: #ffffff;
+}
+
+.weather-default {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+}
+
+.lekker-card {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.lekker-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 25px;
+  color: inherit;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.lekker-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.5);
+  color: inherit;
+  transform: translateY(-2px);
+}
+
+.lekker-input {
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 15px;
+  color: inherit;
+  backdrop-filter: blur(5px);
+}
+
+.lekker-input:focus {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.5);
+  color: inherit;
+  box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.25);
+}
+
+.lekker-input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* classes for smaller mobile devices */
+@media (max-width: 576px) {
+  .lekker-card {
+    margin: 10px;
+    padding: 20px !important;
+  }
+
+  h1 {
+    font-size: 2rem !important;
+  }
+
+  .temperature {
+    font-size: 3rem !important;
+  }
+}
