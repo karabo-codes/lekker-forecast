@@ -1,0 +1,18 @@
+.spinner-container {
+  text-align: center;
+}
+
+.spinner-icon {
+  font-size: 2rem;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+p {
+  font-size: 1.1rem;
+  font-weight: 500;
+}

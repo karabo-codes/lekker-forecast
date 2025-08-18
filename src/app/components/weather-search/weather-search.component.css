@@ -1,0 +1,41 @@
+.search-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+h1 {
+  font-size: 3rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.search-form .input-group {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.suggested-cities button {
+  font-size: 0.85rem;
+  padding: 5px 15px;
+}
+
+/* classes for smaller mobile devices */
+@media (max-width: 576px) {
+  .search-container {
+    padding: 0 10px;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  .suggested-cities {
+    margin-top: 1rem !important;
+  }
+
+  .suggested-cities button {
+    font-size: 0.8rem;
+    padding: 4px 12px;
+  }
+}

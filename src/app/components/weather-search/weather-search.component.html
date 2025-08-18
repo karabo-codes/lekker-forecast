@@ -1,0 +1,45 @@
+<div class="search-container mb-4">
+  <h1 class="text-center mb-4 fw-bold">
+    <i class="bi bi-sun text-warning me-2"></i>
+    Lekker Forecast
+  </h1>
+
+  <form (ngSubmit)="onSubmit()" class="search-form">
+    <div class="input-group mb-3">
+      <input
+        type="text"
+        class="form-control lekker-input"
+        placeholder="Enter a South African city... (e.g., Cape Town, Johannesburg)"
+        [(ngModel)]="cityName"
+        name="cityName"
+        [disabled]="isLoading()"
+        #cityInput
+        autocomplete="off"
+      >
+      <button
+        class="btn lekker-btn"
+        type="submit"
+        [disabled]="!cityName().trim() || isLoading()"
+      >
+        <i class="bi bi-search me-2"></i>
+        <span class="d-none d-sm-inline">Search</span>
+      </button>
+    </div>
+  </form>
+
+  <div class="suggested-cities mt-3">
+    <p class="text-center mb-2 opacity-75">
+      <small>Popular SA cities:</small>
+    </p>
+    <div class="d-flex flex-wrap justify-content-center gap-2">
+      <button
+        *ngFor="let city of suggestedCities"
+        class="btn btn-sm lekker-btn"
+        (click)="selectCity(city)"
+        [disabled]="isLoading()"
+      >
+        {{ city }}
+      </button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,92 @@
+.weather-card {
+  max-width: 800px;
+  margin: 0 auto;
+  transition: transform 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-5px);
+}
+
+.city-name {
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+.temperature {
+  font-size: 4rem;
+  line-height: 1;
+}
+
+.weather-icon-large i {
+  font-size: 4rem !important;
+}
+
+.weather-description h4 {
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.detail-item {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.weather-footer {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.Math {
+  display: none;
+}
+
+/* classes for mobile devices */
+@media (max-width: 768px) {
+  .temperature-display {
+    flex-direction: column;
+    align-items: center !important;
+    text-align: center;
+  }
+
+  .temperature {
+    font-size: 3rem;
+    margin-bottom: 1rem !important;
+  }
+
+  .weather-icon-large i {
+    font-size: 3rem !important;
+  }
+
+  .city-name {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .weather-description {
+    text-align: center;
+  }
+
+  .weather-details {
+    margin-top: 2rem;
+  }
+}
+
+/* classes for smaller mobile devices */
+@media (max-width: 576px) {
+  .weather-card {
+    margin: 0 10px;
+  }
+
+  .temperature {
+    font-size: 2.5rem;
+  }
+
+  .weather-icon-large i {
+    font-size: 2.5rem !important;
+  }
+
+  .city-name {
+    font-size: 1.3rem;
+  }
+}
